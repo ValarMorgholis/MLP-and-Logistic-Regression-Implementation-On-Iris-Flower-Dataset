@@ -1,2 +1,7 @@
-# MLP and Logistic Regression Implementation On Iris Flower Dataset
-Classification Implementation On Iris Flower Dataset
+# To Run all Ctrl + F9
+
+## MLP(Iris).ipynb add Iris.csv file to colab main directory.
+
+## Logistic(Iris).ipynb have no dependency
+
+Author: M.M.Mirzaie

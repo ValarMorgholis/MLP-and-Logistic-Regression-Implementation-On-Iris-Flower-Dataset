@@ -1,0 +1,5 @@
+Logistic(Iris).ipynb
+https://colab.research.google.com/drive/127KYKsEaZz22IigW8WeKQbl6N9d0YoDn?usp=sharing
+
+MLP(Iris).ipynb
+https://colab.research.google.com/drive/1zB1fVrGWpbGoO4DjvbV-Rpfy4CRkOXH-?usp=sharing
